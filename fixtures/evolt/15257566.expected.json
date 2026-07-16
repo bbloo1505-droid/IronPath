@@ -1,0 +1,48 @@
+{
+  "provider": "evolt_360",
+  "parserVersion": "evolt_v3a5_v1",
+  "sourceFilename": "15257566.pdf",
+  "templateMarker": "v3a_5",
+  "scanTakenAt": "2026-07-14T10:38:00+10:00",
+  "name": "Ben",
+  "gender": "Male",
+  "age": 25,
+  "heightCm": 176,
+  "weightKg": 78.0,
+  "leanMassKg": 60.5,
+  "skeletalMuscleMassKg": 33.5,
+  "proteinKg": 12.4,
+  "mineralKg": 4.6,
+  "fatMassKg": 17.5,
+  "subcutaneousFatMassKg": 15.2,
+  "visceralFatMassKg": 2.3,
+  "visceralFatAreaCm2": 71,
+  "bodyFatPercent": 22.4,
+  "visceralFatLevel": 8,
+  "totalBodyWaterKg": 43.5,
+  "intracellularFluidKg": 29.1,
+  "extracellularFluidKg": 14.4,
+  "bmrKcal": 1676,
+  "teeKcal": 2581,
+  "bioAge": 26,
+  "bwiScore": 7.7,
+  "abdominalCircumferenceCm": 89.3,
+  "waistToHipRatio": 0.81,
+  "segments": [
+    { "region": "right_arm", "leanMassKg": 3.30, "fatMassKg": 0.98 },
+    { "region": "left_arm", "leanMassKg": 3.27, "fatMassKg": 1.02 },
+    { "region": "torso", "leanMassKg": 26.22, "fatMassKg": 10.21 },
+    { "region": "right_leg", "leanMassKg": 8.82, "fatMassKg": 2.62 },
+    { "region": "left_leg", "leanMassKg": 8.98, "fatMassKg": 2.67 }
+  ],
+  "nutrition": {
+    "caloriesKcalRange": [1876, 1976],
+    "proteinGRange": [141, 148],
+    "carbohydratesGRange": [164, 173],
+    "fatGRange": [73, 77]
+  },
+  "notes": {
+    "alignsWithAssetPackSample": "data/sample-body-scan.json core metrics",
+    "bwiTextQuirk": "Extracted stream may show 7.710; normalise to 7.7"
+  }
+}

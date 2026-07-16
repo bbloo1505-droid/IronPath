@@ -1,0 +1,404 @@
+{
+  "name": "Balanced Upper / Lower",
+  "sequence": [
+    "upper-a",
+    "lower-a",
+    "upper-b",
+    "lower-b"
+  ],
+  "scheduleMode": "rotation",
+  "workouts": [
+    {
+      "id": "upper-a",
+      "name": "Upper A",
+      "exercises": [
+        {
+          "name": "Incline Dumbbell Press",
+          "sets": 3,
+          "reps": [
+            6,
+            10
+          ],
+          "rir": [
+            2,
+            1
+          ],
+          "restSec": 165
+        },
+        {
+          "name": "Lat Pulldown",
+          "sets": 3,
+          "reps": [
+            8,
+            12
+          ],
+          "rir": [
+            2,
+            1
+          ],
+          "restSec": 135
+        },
+        {
+          "name": "Dumbbell Shoulder Press",
+          "sets": 3,
+          "reps": [
+            6,
+            10
+          ],
+          "rir": [
+            2,
+            1
+          ],
+          "restSec": 165
+        },
+        {
+          "name": "Chest-Supported Row",
+          "sets": 3,
+          "reps": [
+            8,
+            12
+          ],
+          "rir": [
+            2,
+            1
+          ],
+          "restSec": 135
+        },
+        {
+          "name": "Pec Deck",
+          "sets": 2,
+          "reps": [
+            10,
+            15
+          ],
+          "rir": [
+            1,
+            0
+          ],
+          "restSec": 90
+        },
+        {
+          "name": "Single-Arm Cable Lateral Raise",
+          "sets": 3,
+          "reps": [
+            12,
+            20
+          ],
+          "rir": [
+            1,
+            0
+          ],
+          "restSec": 75
+        },
+        {
+          "name": "Incline Dumbbell Curl",
+          "sets": 2,
+          "reps": [
+            8,
+            12
+          ],
+          "rir": [
+            1,
+            0
+          ],
+          "restSec": 90
+        },
+        {
+          "name": "Cable Triceps Pressdown",
+          "sets": 2,
+          "reps": [
+            10,
+            15
+          ],
+          "rir": [
+            1,
+            0
+          ],
+          "restSec": 90
+        }
+      ]
+    },
+    {
+      "id": "lower-a",
+      "name": "Lower A",
+      "exercises": [
+        {
+          "name": "Hack Squat",
+          "sets": 3,
+          "reps": [
+            6,
+            10
+          ],
+          "rir": [
+            2,
+            1
+          ],
+          "restSec": 180
+        },
+        {
+          "name": "Romanian Deadlift",
+          "sets": 3,
+          "reps": [
+            6,
+            10
+          ],
+          "rir": [
+            2,
+            1
+          ],
+          "restSec": 180
+        },
+        {
+          "name": "Lying Hamstring Curl",
+          "sets": 3,
+          "reps": [
+            10,
+            15
+          ],
+          "rir": [
+            1,
+            0
+          ],
+          "restSec": 90
+        },
+        {
+          "name": "Leg Extension",
+          "sets": 2,
+          "reps": [
+            10,
+            15
+          ],
+          "rir": [
+            1,
+            0
+          ],
+          "restSec": 90
+        },
+        {
+          "name": "Standing Calf Raise",
+          "sets": 3,
+          "reps": [
+            8,
+            12
+          ],
+          "rir": [
+            1,
+            0
+          ],
+          "restSec": 90
+        },
+        {
+          "name": "Cable Crunch",
+          "sets": 3,
+          "reps": [
+            10,
+            15
+          ],
+          "rir": [
+            2,
+            1
+          ],
+          "restSec": 75
+        }
+      ]
+    },
+    {
+      "id": "upper-b",
+      "name": "Upper B",
+      "exercises": [
+        {
+          "name": "Seated Chest Press Machine",
+          "sets": 3,
+          "reps": [
+            8,
+            12
+          ],
+          "rir": [
+            2,
+            1
+          ],
+          "restSec": 150
+        },
+        {
+          "name": "Assisted Pull-Up",
+          "sets": 3,
+          "reps": [
+            6,
+            10
+          ],
+          "rir": [
+            2,
+            1
+          ],
+          "restSec": 165,
+          "loadMode": "assistance"
+        },
+        {
+          "name": "Seated Cable Row",
+          "sets": 3,
+          "reps": [
+            8,
+            12
+          ],
+          "rir": [
+            2,
+            1
+          ],
+          "restSec": 135
+        },
+        {
+          "name": "Cable Fly",
+          "sets": 2,
+          "reps": [
+            10,
+            15
+          ],
+          "rir": [
+            1,
+            0
+          ],
+          "restSec": 90
+        },
+        {
+          "name": "Single-Arm Cable Lateral Raise",
+          "sets": 3,
+          "reps": [
+            12,
+            20
+          ],
+          "rir": [
+            1,
+            0
+          ],
+          "restSec": 75
+        },
+        {
+          "name": "Single-Arm Cable Rear-Delt Fly",
+          "sets": 2,
+          "reps": [
+            12,
+            20
+          ],
+          "rir": [
+            1,
+            0
+          ],
+          "restSec": 75
+        },
+        {
+          "name": "Hammer Curl",
+          "sets": 2,
+          "reps": [
+            8,
+            12
+          ],
+          "rir": [
+            1,
+            0
+          ],
+          "restSec": 90
+        },
+        {
+          "name": "Overhead Cable Triceps Extension",
+          "sets": 2,
+          "reps": [
+            10,
+            15
+          ],
+          "rir": [
+            1,
+            0
+          ],
+          "restSec": 90
+        }
+      ]
+    },
+    {
+      "id": "lower-b",
+      "name": "Lower B",
+      "exercises": [
+        {
+          "name": "Barbell Back Squat",
+          "sets": 3,
+          "reps": [
+            6,
+            10
+          ],
+          "rir": [
+            2,
+            1
+          ],
+          "restSec": 210
+        },
+        {
+          "name": "Hip Thrust / Glute Drive",
+          "sets": 3,
+          "reps": [
+            8,
+            12
+          ],
+          "rir": [
+            2,
+            1
+          ],
+          "restSec": 150
+        },
+        {
+          "name": "Lying Hamstring Curl",
+          "sets": 3,
+          "reps": [
+            10,
+            15
+          ],
+          "rir": [
+            1,
+            0
+          ],
+          "restSec": 90
+        },
+        {
+          "name": "Leg Extension",
+          "sets": 2,
+          "reps": [
+            10,
+            15
+          ],
+          "rir": [
+            1,
+            0
+          ],
+          "restSec": 90
+        },
+        {
+          "name": "Seated Calf Raise",
+          "sets": 3,
+          "reps": [
+            10,
+            15
+          ],
+          "rir": [
+            1,
+            0
+          ],
+          "restSec": 90
+        },
+        {
+          "name": "Hanging Knee Raise",
+          "sets": 3,
+          "reps": [
+            8,
+            15
+          ],
+          "rir": [
+            2,
+            1
+          ],
+          "restSec": 75
+        }
+      ]
+    }
+  ],
+  "substitutionRule": {
+    "bulgarianSplitSquat": "May replace the first squat movement about once per fortnight; 3 \u00d7 8\u201312 per leg."
+  }
+}

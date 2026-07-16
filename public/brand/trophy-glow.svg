@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+<defs><filter id="b"><feGaussianBlur stdDeviation="18"/></filter></defs>
+<circle cx="256" cy="240" r="155" fill="#1687FF" opacity=".22" filter="url(#b)"/>
+<path d="M166 105h180v87c0 74-38 126-90 126s-90-52-90-126v-87Z" stroke="#1687FF" stroke-width="20"/>
+<path d="M166 137H92v35c0 75 38 112 97 119M346 137h74v35c0 75-38 112-97 119" stroke="#1687FF" stroke-width="20" stroke-linecap="round"/>
+<path d="M256 318v70M190 430h132M212 388h88" stroke="#1687FF" stroke-width="20" stroke-linecap="round"/>
+<path d="m256 145 18 37 41 6-30 29 7 41-36-19-36 19 7-41-30-29 41-6 18-37Z" fill="#DCEBFF"/>
+</svg>

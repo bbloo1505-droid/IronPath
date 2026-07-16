@@ -1,0 +1,35 @@
+{
+  "template": "Upper A",
+  "readiness": {
+    "sleep": 4,
+    "energy": 4,
+    "soreness": 2,
+    "stress": 2
+  },
+  "sets": [
+    {
+      "exercise": "Incline Dumbbell Press",
+      "set": 1,
+      "type": "working",
+      "weightKgPerDumbbell": 30,
+      "reps": 10,
+      "rir": 2
+    },
+    {
+      "exercise": "Incline Dumbbell Press",
+      "set": 2,
+      "type": "working",
+      "weightKgPerDumbbell": 30,
+      "reps": 9,
+      "rir": 1
+    },
+    {
+      "exercise": "Incline Dumbbell Press",
+      "set": 3,
+      "type": "working",
+      "weightKgPerDumbbell": 30,
+      "reps": 8,
+      "rir": 1
+    }
+  ]
+}

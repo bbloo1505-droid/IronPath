@@ -1,0 +1,22 @@
+{
+  "nextWorkout": "Upper A",
+  "sequencePosition": 0,
+  "weeklyWeightKg": 78.0,
+  "topImprovements": [
+    {
+      "exercise": "Incline Dumbbell Press",
+      "changePercent": 7.4
+    },
+    {
+      "exercise": "Lat Pulldown",
+      "changePercent": 5.2
+    }
+  ],
+  "needsAttention": [
+    {
+      "exercise": "Calf Raise",
+      "reason": "Insufficient recent data"
+    }
+  ],
+  "syncState": "synced"
+}

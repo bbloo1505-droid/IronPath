@@ -1,0 +1,18 @@
+{
+  "provider": "Evolt 360",
+  "scanDate": "2026-07-14T10:38:00+10:00",
+  "heightCm": 176,
+  "weightKg": 78.0,
+  "bodyFatPercent": 22.4,
+  "fatMassKg": 17.5,
+  "leanMassKg": 60.5,
+  "skeletalMuscleMassKg": 33.5,
+  "visceralFatLevel": 8,
+  "visceralFatAreaCm2": 71,
+  "abdominalCircumferenceCm": 89.3,
+  "totalBodyWaterKg": 43.5,
+  "bmrKcal": 1676,
+  "teeKcal": 2581,
+  "goalBodyFatPercent": 15,
+  "sourceFile": "Evolt PDF"
+}

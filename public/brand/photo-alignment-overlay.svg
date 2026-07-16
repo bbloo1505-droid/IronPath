@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 1000" fill="none">
+<rect x="12" y="12" width="576" height="976" rx="32" stroke="#1687FF" stroke-width="4" stroke-dasharray="16 16" opacity=".9"/>
+<line x1="300" y1="70" x2="300" y2="930" stroke="#1687FF" stroke-width="3" opacity=".7"/>
+<ellipse cx="300" cy="160" rx="65" ry="82" stroke="#1687FF" stroke-width="3" opacity=".75"/>
+<path d="M205 280Q300 220 395 280L430 610Q380 690 340 700L360 930H240L260 700Q220 690 170 610L205 280Z" stroke="#1687FF" stroke-width="3" opacity=".65"/>
+</svg>

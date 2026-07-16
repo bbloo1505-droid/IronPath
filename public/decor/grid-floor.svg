@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 700" fill="none">
+<defs><linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#1687FF" stop-opacity=".45"/><stop offset="1" stop-color="#1687FF" stop-opacity="0"/></linearGradient></defs>
+<g stroke="url(#fade)" stroke-width="2">
+<path d="M800 0L0 700"/><path d="M800 0L200 700"/><path d="M800 0L400 700"/><path d="M800 0L600 700"/><path d="M800 0L800 700"/><path d="M800 0L1000 700"/><path d="M800 0L1200 700"/><path d="M800 0L1400 700"/><path d="M800 0L1600 700"/>
+<path d="M120 120H1480"/><path d="M65 210H1535"/><path d="M25 315H1575"/><path d="M0 440H1600"/><path d="M0 575H1600"/>
+</g></svg>
